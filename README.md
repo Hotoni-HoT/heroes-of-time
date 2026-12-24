@@ -47,7 +47,7 @@ Five dungeons in a row. You fall, you come back stronger.
 
 ## Football
 
-A match at Lon Lon Ranch, from 1 against 1 to 4 against 4, plus a goalkeeper on each team. Skull Kids on one side, Stalchildren on the other. Pass, lob, tackle, charge your shot. Bots of three levels fill the teams, or play with friends only.
+A match at Lon Lon Ranch, from 1 against 1 to 4 against 4, plus a goalkeeper on each team. Pick your team: Skull Kids, Stalchildren, Kokiri, Gorons, Zoras, Gerudo, villagers or Armos statues. Pass, lob, tackle, volley, head the ball, charge your shot. Bots of three levels fill the teams, or play with friends only.
 
 <img src="images/gallery_football.jpg" alt="Football" width="100%">
 
@@ -105,7 +105,7 @@ Bugs will happen: help us hunt them down. "Report a bug" is on the launcher's ho
 
 The Legend of Zelda: Ocarina of Time and its 2026 remake are © Nintendo. This is a free fan project. It is not affiliated with, endorsed by or sponsored by Nintendo. Nintendo Switch and The Legend of Zelda are trademarks of Nintendo.
 
-- This repository and its releases contain no copy of the game, no game code and no keys. The mod's changes are applied on your PC, to your own copy of the game.
+- This repository and its releases contain no game files, no game code, no game assets and no keys. What the mod needs from the game is made on your PC, from your own copy.
 - What Longshot generates on your PC from your copy contains Nintendo's code. It is for your own use only: don't share it, upload it or ship it.
 - Issues, pull requests or discussions that contain game files, keys, generated code or links to pirated copies will be removed. Piracy is not supported in any way.
 - Follow the copyright laws of your country. Dumping a game you own for personal use is legal in some countries and not in others; that is your responsibility.
@@ -121,5 +121,7 @@ It includes or uses work by others, each under its own license. The full texts a
 | [MinHook 1.3.4](https://github.com/TsudaKageyu/minhook) | Connecting the mod to the game | BSD 2-Clause |
 | [Opus 1.5.2](https://opus-codec.org) | Voice chat | BSD 3-Clause |
 | [RNNoise 0.2](https://gitlab.xiph.org/xiph/rnnoise) | Microphone noise removal | BSD 3-Clause |
+| [CMU Graphics Lab Motion Capture Database](http://mocap.cs.cmu.edu) | Some animations | CMU's terms, quoted in the notices |
+| [Universal Animation Library 1 and 2](https://quaternius.com) | Some animations | CC0 1.0 |
 | Steam API library | Online play through Steam | © Valve Corporation, Valve's own terms |
 | Longshot | Running the game | Not included: downloaded from its official site, under its own license |
