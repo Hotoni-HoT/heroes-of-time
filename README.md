@@ -10,6 +10,8 @@
 
 </div>
 
+A mod for the **2026 remake of The Legend of Zelda: Ocarina of Time** (Nintendo Switch 2), played on PC. It does not work with the Nintendo 64 original.
+
 The whole adventure in co-op, a Roguelite with generated dungeons, football at Lon Lon Ranch and waves of enemies. All in one launcher.
 
 <p align="center">
@@ -82,7 +84,7 @@ A match at Lon Lon Ranch, from 1 against 1 to 4 against 4, plus a goalkeeper on 
 3. **Play.** Solo, co-op or split screen. The mod then updates itself.
 
 > [!IMPORTANT]
-> You need **your own copy of the game** (.nup). It is not included, and no link to it will be given here.
+> You need **your own copy of the remake** (.nup). It is not included, and no link to it will be given here.
 
 <details>
 <summary><b>Good to know before you start</b></summary>
@@ -101,7 +103,7 @@ Bugs will happen: help us hunt them down. "Report a bug" is on the launcher's ho
 
 ## Respect copyright
 
-The Legend of Zelda: Ocarina of Time is © Nintendo. This is a free fan project. It is not affiliated with, endorsed by or sponsored by Nintendo. Nintendo Switch and The Legend of Zelda are trademarks of Nintendo.
+The Legend of Zelda: Ocarina of Time and its 2026 remake are © Nintendo. This is a free fan project. It is not affiliated with, endorsed by or sponsored by Nintendo. Nintendo Switch and The Legend of Zelda are trademarks of Nintendo.
 
 - This repository and its releases contain no copy of the game, no game code and no keys. The mod's changes are applied on your PC, to your own copy of the game.
 - What Longshot generates on your PC from your copy contains Nintendo's code. It is for your own use only: don't share it, upload it or ship it.
