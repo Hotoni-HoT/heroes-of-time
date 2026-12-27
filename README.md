@@ -40,9 +40,11 @@ Five dungeons in a row. You fall, you come back stronger.
 | | |
 |:--|:--|
 | **Randomly generated dungeons** | 250 floors built out of the temples' rooms and dozens of hand-made ones. Keys, traps, ambushes, secret rooms: nothing is where you left it. |
-| **Over 40 gifts to combine** | Electric boomerang, burning blade, black hole... Stack them, find the synergies, and your weapons stop behaving the way they should. |
+| **Over 50 gifts to combine** | Electric boomerang, burning blade, black hole... Stack them, find the synergies, and your weapons stop behaving the way they should. |
 | **Stronger with every run** | Shards, permanent upgrades, 63 achievements, gifts to unlock. |
-| **Five difficulties** | From one dungeon to the next, the enemies get tougher. Beware of the ones with a coloured aura. |
+| **Five difficulties** | From one dungeon to the next, the enemies get tougher. Beware of the ones with unusual colours. |
+| **Support spells** | Shield your allies, heal them, freeze the enemies or raise everyone's damage, with your magic meter. |
+| **Endless mode** | After the fifth dungeon, keep your gifts and go on against stronger and stronger enemies. |
 | **Alone or up to four** | Merchants, a treasure thief, golden enemies, and a boss at the end of every floor. |
 
 ## Football
@@ -63,7 +65,7 @@ A match at Lon Lon Ranch, from 1 against 1 to 4 against 4, plus a goalkeeper on 
 | **Split screen** | 2 to 4 players on one PC, each with their own controller. It can also go online. |
 | **Voice and text chat** | In the game itself: by proximity in 3D, global, or both. |
 | **Between friends** | Carry and throw each other, emotes, optional PvP. |
-| **Your look** | Link's colour, your horse and its saddle. |
+| **Your character** | Play as Link, Malon, Zelda, Ruto or Darunia, child and adult, in eleven colours. Your horse and its saddle too. |
 | **In-game menu (F6)** | Players, rules, mode change, friends, and a "Stuck?" button. |
 
 <details>
@@ -89,7 +91,7 @@ A match at Lon Lon Ranch, from 1 against 1 to 4 against 4, plus a goalkeeper on 
 <details>
 <summary><b>Good to know before you start</b></summary>
 
-- Windows PC. The game runs on Longshot 4.3.0, installed by the launcher.
+- Windows PC. The game runs on Longshot 4.3.1, installed by the launcher.
 - Steam must be open to play online through Steam.
 - All players of a game need the same version of the mod.
 - Split screen runs one game per player: it needs a lot of memory. The launcher tells you if your PC is short.
