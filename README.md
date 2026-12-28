@@ -39,7 +39,7 @@ Five dungeons in a row. You fall, you come back stronger.
 
 | | |
 |:--|:--|
-| **Randomly generated dungeons** | 250 floors built out of the temples' rooms and dozens of hand-made ones. Keys, traps, ambushes, secret rooms: nothing is where you left it. |
+| **Randomly generated dungeons** | 300 floors built out of the temples' rooms and dozens of hand-made ones. Keys, traps, ambushes, secret rooms: nothing is where you left it. |
 | **Over 50 gifts to combine** | Electric boomerang, burning blade, black hole... Stack them, find the synergies, and your weapons stop behaving the way they should. |
 | **Stronger with every run** | Shards, permanent upgrades, 63 achievements, gifts to unlock. |
 | **Five difficulties** | From one dungeon to the next, the enemies get tougher. Beware of the ones with unusual colours. |
