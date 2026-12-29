@@ -8,6 +8,8 @@
 
 1 to 4 players &nbsp;·&nbsp; Online or split screen &nbsp;·&nbsp; Updates itself &nbsp;·&nbsp; In English and French
 
+<b>Discord:</b> we are on the <a href="https://discord.gg/magicbean">Magic Bean server</a>, in <a href="https://discord.com/channels/1569849200047427645/1575989725028683957">the Heroes of Time channel</a>
+
 </div>
 
 A mod for the **2026 remake of The Legend of Zelda: Ocarina of Time** (Nintendo Switch 2), played on PC. It does not work with the Nintendo 64 original.
@@ -102,6 +104,8 @@ A match at Lon Lon Ranch, from 1 against 1 to 4 against 4, plus a goalkeeper on 
 ## This is a beta
 
 Bugs will happen: help us hunt them down. "Report a bug" is on the launcher's home page and in the in-game menu (F6), and your logs go with the report.
+
+Questions, ideas, or looking for players? Join the [Magic Bean Discord](https://discord.gg/magicbean), then open [our channel](https://discord.com/channels/1569849200047427645/1575989725028683957).
 
 ## Respect copyright
 
