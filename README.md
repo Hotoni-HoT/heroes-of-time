@@ -35,18 +35,18 @@ The host decides: a game only takes invaders if its invasions are on. When one a
 
 ## Roguelite
 
-Five dungeons in a row. You fall, you come back stronger.
+Six dungeons in a row, and the last one is unlike any other. You fall, you come back stronger.
 
 <img src="images/gallery_roguelite.jpg" alt="Roguelite" width="100%">
 
 | | |
 |:--|:--|
 | **Randomly generated dungeons** | 300 floors built out of the temples' rooms and dozens of hand-made ones. Keys, traps, ambushes, secret rooms: nothing is where you left it. |
-| **Over 50 gifts to combine** | Electric boomerang, burning blade, black hole... Stack them, find the synergies, and your weapons stop behaving the way they should. |
-| **Stronger with every run** | Shards, permanent upgrades, 63 achievements, gifts to unlock. |
+| **Over 60 gifts to combine** | Electric boomerang, burning blade, black hole... Stack them, find the synergies, and your weapons stop behaving the way they should. |
+| **Stronger with every run** | Shards, permanent upgrades, over 80 achievements, gifts to unlock. |
 | **Five difficulties** | From one dungeon to the next, the enemies get tougher. Beware of the ones with unusual colours. |
 | **Support spells** | Shield your allies, heal them, freeze the enemies or raise everyone's damage, with your magic meter. |
-| **Endless mode** | After the fifth dungeon, keep your gifts and go on against stronger and stronger enemies. |
+| **Endless mode** | After the sixth dungeon, keep your gifts and go on against stronger and stronger enemies. |
 | **Alone or up to four** | Merchants, a treasure thief, golden enemies, and a boss at the end of every floor. |
 
 ## Football
@@ -66,6 +66,7 @@ A match at Lon Lon Ranch, from 1 against 1 to 4 against 4, plus a goalkeeper on 
 | **Online** | Through Steam: public games, friends, or private with a password. Local network too. |
 | **Split screen** | 2 to 4 players on one PC, each with their own controller. It can also go online. |
 | **Voice and text chat** | In the game itself: by proximity in 3D, global, or both. |
+| **Spectators** | Watch a friend's game without taking part: follow a player closely, or fly around as a little fairy. The host decides. |
 | **Between friends** | Carry and throw each other, emotes, optional PvP. |
 | **Your character** | Play as Link, Malon, Zelda, Ruto or Darunia, child and adult, in eleven colours. Your horse and its saddle too. |
 | **In-game menu (F6)** | Players, rules, mode change, friends, and a "Stuck?" button. |
@@ -85,7 +86,7 @@ A match at Lon Lon Ranch, from 1 against 1 to 4 against 4, plus a goalkeeper on 
 
 1. **[Download the archive](../../releases/latest)** and extract the "Heroes of Time" folder where you like.
 2. **Start "Heroes of Time.exe".** It installs Longshot, finds your game file and prepares everything. The first time takes 15 to 40 minutes.
-3. **Play.** Solo, co-op or split screen. The mod then updates itself.
+3. **Play.** Solo, co-op or split screen. The mod then updates itself, and the launcher tells you when a new version comes out.
 
 > [!IMPORTANT]
 > You need **your own copy of the remake** (.nup). It is not included, and no link to it will be given here.
